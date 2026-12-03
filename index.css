@@ -1,44 +1,212 @@
-*{
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
 }
-main{
-    max-width: 1100px;
-    margin:auto;
-}
-header{
-    display: flex;
-    justify-content: space-between;
-}
-.head-button-container{
-    display: flex;
-    gap:10px;
 
+body {
+  background: #ffffff;
+  color: #111827;
+  margin: auto;
+
+  
+  
+  
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e5e7eb;
+  max-width: 1100px;
+  margin:auto;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  color: #0077ff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-decoration: none;
+  color: #111827;
+  font-weight: 600;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  color: #111827;
+}
+
+svg.lucide {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2;
 }
 .inside-header{
-    display: flex;
-    gap:20px;
-}
-.logo{
-    width: 119px;
-    height: 39px;
-}
-.head-button{
-    font-size: 16px;
-    font-weight: 700;
-    font-style: bold;
+   display: flex; 
+   gap: 20px;
 }
 .top-right{
-    display: flex;
-    gap:30px;
+   display: flex; 
+   gap: 20px;
 }
 .top-right-text-text{
-    display: flex;
-    gap:10px;
+   display: flex; 
+   gap: 20px;
+}
+.top-section{
+    margin:auto;
+    gap: 20px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F7F7F7 100%);
+    max-width: 1920px;
+    padding: 20px 410px 50px 410px;
+    
+
 }
 .ad{
+    display: flex; 
+    gap: 20px;
     border-radius: 10px;
-    height: 315px;
-    background-color:#b4afaf ;
+    padding: 40px;
+    background: linear-gradient(90deg, #F4F4F4 7%, rgba(255, 255, 255, 0.22) 17%);
+
+}
+.flex-direction-column{
+    display: flex; 
+    flex-direction: column;
+    gap: 20px;
+}
+.bisness{
+    border: 1px solid #E08100;
+    border-radius: 100px;
+    width: 73px;
+    height: 30px;
+    background-image: linear-gradient(#E08100,#C90027);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.button{
+    border-radius: 100px;
+    width: 65.25px;
+    height: 36px;
+    align-items:center;
+    justify-content:  space-between;
+    display: flex;
+    background-color:#F0EFEF;
+    color:#767676;
+    padding:6px;
+}
+.icon{
+    width: 16.4px;
+    height: 16px;
+    color:#C6C6C6;
+    width: 16.4px;
+    height: 16px;
+    display: inline-block;
+    background-color: #C6C6C6;
+    -webkit-mask: url("/forward.svg") no-repeat center / contain;
+    mask: url("/forward.svg") no-repeat center / contain;
+}
+
+.icon-text{
+    font-size: 16px;
+    font-weight: 700;
+    color:#767676;
+}
+.bisness-text{
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+
+    
+}
+.ad-big-text{
+    font-size: 26px;
+    font-weight: 700;
+    color: #000000;
+  
+
+}
+.ad-small-text{
+    font-size: 13px;
+    font-weight: 500;
+    color: #000000;
+    margin-top: 20px;
+    opacity: 40%;
+    margin-bottom: 20px;
+}
+.ad-image{
+    width: 542.5px;
+    height: 385px;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+.ad-image img{
+     width: 542.5px;
+    height: 385px;
+    object-fit: cover;
+    display: block;
+}
+.more{
+  display: flex;
+
+  position: absolute;
+  font-size: 16px;
+  font-weight: 700;
+  top: 50%;
+  left: 50%;
+  opacity: 0;
+  z-index: 1;
+}
+.ad-image:hover img {
+  transform: scale(1.1);
+  opacity: 0.7;
+  
+  
+
+}
+.ad-image:hover .more {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.1);
+}
+.top-section-news-text img{
+  
+    width: 263.75px;
+    height: 175px;
+    object-fit: cover;
+}
+
+.top-section-news-text >p{
+  
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 13.67px;
+  vertical-align: middle;
+  margin-top: 10px;
+
+}
+.top-section-news{
+  display: flex;
+  gap: 20px;
+  margin-top: 30px;
 }
