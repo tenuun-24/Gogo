@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gogo.mn</title>
 </head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=home,settings,stat_minus_1,search,cloud,event,currency_exchange,turn_right,send,chat,share"/>
 <link rel="stylesheet" href="index.css">
 <body>
     <main>
@@ -14,15 +15,14 @@
                     <img class="logo" src="/Link → gogo-logo.345096b3.png.png" alt="">
                 </div>
                 <nav class="nav-links">
-                    <a href="#">Мэдээ <span id="icon-chevron-1"></span></a>
-                    <a href="#">GoGo булан <span id="icon-chevron-2"></span></a>
-                    <a href="#">Үзэх <span id="icon-play"></span></a>
-                    <a href="#">Хэв маяг <span id="icon-play"></span></a>
+                    <a href="#">Мэдээ <span class="material-symbols-outlined">stat_minus_1</span></a>
+                    <a href="#">GoGo булан <span class="material-symbols-outlined">stat_minus_1</span></a>
+                    <a href="#"><div class="red-dot"></div>Үзэх <span class="material-symbols-outlined">stat_minus_1</span></a>
+                    <a href="#">Хэв маяг <span class="material-symbols-outlined">stat_minus_1</span></a>
                 </nav>
             </div>
             <div class="nav-actions">
-                <button class="icon-btn" aria-label="Хайлт"><span id="icon-search"></span></button>
-                <button class="icon-btn" aria-label="Шөнийн горим"><span id="icon-moon"></span></button>
+                <span class="material-symbols-outlined">search</span>
             </div>
             <div class="top-right">
                 <div class="weather">
@@ -30,16 +30,18 @@
                         Цаг агаар
                     </p>
                     <div class="top-right-text-text">
-                        <img class="icon-img" src="/icon-cloud.438284f4.svg.png" alt="">
+                        <scan class="material-symbols-outlined cloud">cloud</scan>
                         <p class="top-right-text-number">27</p>
                     </div>
                 </div>
                 <div class="prediction">
-                     <p class="top-right-text">
+                    
+                    <p class="top-right-text">
                         Зурхай
                     </p>
                     <div class="top-right-text-text">
-                        <img src="/calendar-icon.7e594c4b.svg.png" alt="">
+                        <scan class="material-symbols-outlined event">event</scan>
+                        <p class="top-right-text-number">5.20</p>
                     </div>
                 </div>
                 <div class="dollar-value">
@@ -47,7 +49,8 @@
                         Валютын ханш
                     </p>
                     <div class="top-right-text-text">
-                        $ | 3382₮
+                        <scan class="material-symbols-outlined value">currency_exchange</scan>
+                        <p class="top-right-text-number">3500₮</p>
                     </div>
                 </div>
             </div>
@@ -72,14 +75,15 @@
                             Бүтээгдэхүүний сертификатыг амжилттай гардан авлаа.
                         </p>
                         <div class="button">
-                            <span class="icon"></span> <div class="icon-text">Хуваалцах</div>
+                            <span class="material-symbols-outlined">share</span>
+                            <p>12</p>
                         </div>
                     </div>
                 </div>
-                    <div class="ad-image">
-                        <img  src="/Link.png" alt="">
-                        <div class="more">Дэлгэрэнгүй</div>
-                    </div>
+                <div class="ad-image">
+                    <img  src="/Link.png" alt="">
+                    <div class="more">Дэлгэрэнгүй</div>
+                </div>
             
             </div>
             <div class="top-section-news">
@@ -90,7 +94,16 @@
                         эхийн нэг, хоёрдугаар одон хүртэж<br>
                         байна
                     </p>
-                    <div></div>
+                    <div class="reply">
+                        <div class="share">
+                            <span class="material-symbols-outlined">share</span>
+                            <p>109</p>
+                        </div>
+                        <div class="comment">
+                            <span class="material-symbols-outlined">chat</span>
+                            <p>67</p>
+                        </div>
+                    </div>
                 </div>
                 <div class="top-section-news-text">
                     <img src="/319032-20052024-1716178547-1713307895-aldart_eh_uranholboo.jpg.png" alt="">
@@ -104,6 +117,12 @@
                     </div>
                 </div>
             </div>
+            <span class="material-symbols-outlined">
+                home
+            </span>
+            <span class="material-symbols-outlined">
+                settings
+            </span>
         </section>
     </main>
     
