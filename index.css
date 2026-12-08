@@ -141,14 +141,12 @@ svg.lucide {
 }
 .comment{
   display: flex;
-  
+  text-align: center;
 }
-.share span{
-  height:13px ;
-  width:auto;
+.share img{
   color:#C6C6C6;
-
-
+  width: 19px;
+  height: 17px;
 }
 .share >p{
   color:#8E8E8E;
@@ -156,14 +154,14 @@ svg.lucide {
   font-weight: 400;
 }
 .comment span{
-  height:13px ;
-  width:auto;
   color:#C6C6C6;
 }
 .comment >p{
   color:#8E8E8E;
   font-size: 13px;
   font-weight: 400;
+  display: flex;
+  text-align: center;
 }
 .button{
     border-radius: 100px;
@@ -256,17 +254,22 @@ svg.lucide {
   
 
 }
-.ad-image:hover .more {
-  opacity: 1;
-  transform: translate(-50%, -50%) scale(1.1);
-}
+.ad-image:hover 
 .top-section-news-text img{
   
     width: 263.75px;
     height: 175px;
     object-fit: cover;
 }
-
+.more {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.1);
+}
+.top-section-news-text{
+  display: flex;
+  gap:10px;
+  flex-direction:column
+}
 .top-section-news-text >p{
   
   font-weight: 700;
@@ -278,6 +281,37 @@ svg.lucide {
 }
 .top-section-news{
   display: flex;
-  gap: 20px;
+  gap: 15px;
   margin-top: 30px;
 }
+.aamii{
+  width:270px;
+  height: 263px;
+}
+.story-section{
+  display: flex;
+  gap:10px;
+  max-width: 1180px;
+  margin:auto;
+  padding: 40px;
+}
+.g-logo{
+  width: 30;
+  height: 30;
+  border-radius: 50%;
+  background-color: #00B0F4;
+
+}
+.g-logo >p{
+  display: flex;
+  text-align: center;
+  justify-content: center;
+
+}
+.story-logo{
+  display: flex;
+}
+.story-img:hover{
+  transform: rotate(15deg);
+}
+
