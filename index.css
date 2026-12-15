@@ -1055,6 +1055,7 @@ svg.lucide {
 .section-video{
   height: 767.25px;
   background-color: #1A1A1A;
+  margin-bottom: 50px;
 }
 .video-container-container{
   max-width: 1180px;
@@ -1075,5 +1076,145 @@ svg.lucide {
   font-style: Bold;
   font-size: 18px;
   color: #fff;
+}
+.video-container{
+  display: flex;
+  gap:15px;
+  display: grid;
+  padding:40px;
+  grid-template-columns: repeat(4, 263.75px);
+  grid-template-rows: repeat(2, 263.75px);
+  row-gap: 60px;
+}
+.live{
+  position: relative;
+  width: 45px;
+  height: 35.04999923706055px;
+  background-color: #F0294F;
+  border-top-left-radius: 5px;
+  position: absolute;
+  top:0%;
+  left:0%;
+    display: flex;
+  gap:2px;
+  justify-content: center;
+  align-items: center;
+  border-bottom-right-radius: 14px;
+  corner-bottom-right-shape: bevel;
+}
+.video-img-box{
+  width: 263.75px;
+  height: 170px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  position: relative;
+  overflow: hidden;
+}
+.video-text{
+  width: 263.75px;
+  margin-top: 7px;
+}
+.video-text >p{
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 13.67px;
+  line-height: 22px;
+  color:white;
+  width: 263px;
+  height: 66px;
 
+}
+.reply-video{
+  color: #C6C6C6;
+  margin-top: -5px;
+  margin-left: 0px;
+}
+.live >b{
+font-weight: 700;
+font-size: 9.18px;
+color: white;
+}
+.white-dot{
+ width:6.5px;
+ height: 6.5px;
+ background-color: white;
+ border-radius: 50%;
+}
+.video{
+  cursor: pointer;
+  margin-top:20px;
+  margin-bottom: 60px;
+}
+.video:hover img{
+  scale:1.1;
+  transition:all 0.5s;
+}
+.photo{
+  width: 45px;
+  height: 35.04999923706055px;
+  background-color: #297CF0;
+  border-top-left-radius: 5px;
+  border-bottom-right-radius: 10px;
+  corner-bottom-right-shape: bevel;
+  position: absolute;
+  top:0%;
+  left: 0%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.photo span{
+  color:white;
+}
+.footer-logo-container{
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+footer{
+  margin-top: 50px;
+  padding: 0px 40px;
+  max-width: 1180px;
+  margin: auto;
+}
+.about-container{
+  display: flex;
+  gap:20px;
+}
+.about{
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+.about >p{
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 15px;
+}
+.horizontal-line{
+  height: 1px;
+  width: 1100px;
+  background-color: #0000000D;
+  margin-bottom: 30px;
+}
+.flatform{
+  display: flex;
+  gap: 14px;
+  color: #00000033;
+}
+.flatform img{
+  cursor: pointer;
+}
+.finelly >p{
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+
+}
+.flatform a{
+  text-decoration: none;
+}
+.finelly{
+  display:flex;
+  justify-content: space-between;
 }
