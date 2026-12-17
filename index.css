@@ -9,6 +9,7 @@ body {
   background: #ffffff;
   color: #111827;
   margin: auto;
+  display: block;
 }
 header {
   display: flex;
@@ -93,11 +94,11 @@ svg.lucide {
 }
 .top-section{
     margin:auto;
+    max-width: 1100px;
     gap: 20px;
     border-radius: 10px;
     background: linear-gradient(180deg, #FFFFFF 0%, #F7F7F7 100%);
-    max-width: 1920px;
-    padding: 20px 410px 50px 410px;
+    
 }
 .ad{
     display: flex; 
@@ -257,17 +258,35 @@ svg.lucide {
   opacity: 0;
   z-index: 1;
   gap:10px;
+  color:white;
 }
-.ad-image:hover{
-  transition: 0.5s;
-  filter: brightness(0.88);
+.more span{
+  display: flex;
+  align-items: start;
+}
+.top-section-news-text:hover img{
+  scale:1.1;
+  transition: all 0.5s;
+  filter: brightness(0.5);
+}
+.top-section-news-text:hover .more{
+  opacity: 1;
+  left: 40%;
+}
+.top-section-news-img-box{
+  width: 263.75px;
+  height: 175px;
+  position: relative;
+  overflow: hidden;
+}
+img{
+  width: 100%;
+  height: 100%;
 }
 .ad-image:hover img {
   transform: scale(1.1);
   transition: 0.5s;
-  
-  
-
+  filter: brightness(0.5);
 }
 .ad-image:hover .more{
     opacity: 1;
@@ -555,11 +574,17 @@ svg.lucide {
   height: 150px;
   border-radius: 5px;
   overflow: hidden;
+  position: relative;
 }
 .main-hard-img:hover img{
   scale: 1.1;
   transition: all 0.5s;
+  filter: brightness(0.5);
 
+}
+.main-hard-img:hover .more{
+  opacity: 1;
+  left: 30%;
 }
 .main-hard-img{
   display: flex;
