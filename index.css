@@ -109,12 +109,11 @@ svg.lucide {
 }
 .ad{
     display: flex; 
-    gap: 20px;
+    column-gap: 10px;
     border-radius: 10px;
     padding: 40px 0px 40px 40px;
     background: linear-gradient(90deg, #F4F4F4 7%, rgba(255, 255, 255, 0.22) 17%)
     ;
-
 }
 .ad-text{
   padding-top: 10px;
@@ -238,6 +237,7 @@ svg.lucide {
     margin-top: 20px;
     opacity: 40%;
     margin-bottom: 20px;
+    align-items: center;
 }
 .ad-image{
     width: 542.5px;
@@ -247,8 +247,10 @@ svg.lucide {
     position: relative;
     overflow: hidden;
     transition: all;
-    margin-left: 35px;
     transition: all 0.5s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 .ad-image img{
     width: 542.5px;
@@ -256,6 +258,7 @@ svg.lucide {
     object-fit: cover;
     display: block;
     transition: all 0.5s;
+    inset:0;
 }
 .more{
   display: flex;
@@ -269,11 +272,14 @@ svg.lucide {
   gap:10px;
   color:white;
   justify-content: center;
-  align-items: ce w
+  align-items:center;
+  width: auto;
+  height: auto;
 }
 .more span{
   display: flex;
   align-items: start;
+  color: white;
 }
 .top-section-news-text:hover img{
   scale:1.1;
@@ -282,7 +288,6 @@ svg.lucide {
 }
 .top-section-news-text:hover .more{
   opacity: 1;
-  left: 40%;
 }
 .top-section-news-img-box{
   width: 263.75px;
@@ -296,9 +301,6 @@ img{
   transition: all 0.5s;
 
 }
-img:hover .more{
-  opacity: 1;
-}
 .ad-image:hover img {
   transform: scale(1.1);
   transition: 0.5s;
@@ -306,9 +308,7 @@ img:hover .more{
 }
 .ad-image:hover .more{
     opacity: 1;
-    transform: translate(-50%, -50%) scale(1.1);
-    display: flex;
-    gap:10px;
+
 }
 .top-section-news-text img{
     width: 263.75px;
@@ -949,8 +949,12 @@ img:hover .more{
   height: 360px;
   border-radius: 5px;
   cursor: pointer;
-}
 
+}
+.style-content:hover .more{
+  opacity: 1;
+  
+}
 .style-img-container span{
   display: flex;
   align-items: center;
@@ -961,6 +965,10 @@ img:hover .more{
   width:263.75px;
   height: 230px;
   overflow: hidden;
+  position: relative;
+}
+.style-img-box span{
+  color: white;
 }
 .style-img-box img{
   width: 100%;
@@ -969,6 +977,7 @@ img:hover .more{
 .style-content:hover img{
   scale:1.1;
   transition: all 0.5s;
+  filter: brightness(0.6);
 }
 .style-img-box-text-bold{
   font-size:16px;
@@ -1031,12 +1040,19 @@ img:hover .more{
   width: 263.75px;
   height: 300px;
 }
+.technologia-content:hover .more{
+ opacity:1;
+}
 .technologia-content-img-box{
   overflow: hidden;
   width: 263.75px;
   height: 170px;
   border-top-left-radius: 5px;
   border-top-right-radius: 5px;
+  position: relative;
+}
+.technologia-content-img-box span{
+  color: white;
 }
 .technologia-content-img-box img{
   width: 100%;
@@ -1045,6 +1061,7 @@ img:hover .more{
 .technologia-content:hover img{
   scale:1.1;
   transition: all 0.5s;
+  filter:brightness(0.6)
 }
 .section-manga{
   max-width: 1180px;
@@ -1083,6 +1100,10 @@ img:hover .more{
   overflow: hidden;
   border-top-left-radius: 5px;
   border-top-right-radius: 5px;
+  position: relative;
+}
+.manga-content-img-box span{
+  color: white;
 }
 .manga-content-img-box img{
   width: 100%;
@@ -1091,6 +1112,10 @@ img:hover .more{
 .manga-content:hover img{
   transform: scale(1.1);
   transition: all 0.5s;
+  filter:brightness(0.6);
+}
+.manga-content:hover .more{
+  opacity: 1;
 }
 .manga-content-text{
   border:1px solid #F1F1F1;
@@ -1154,6 +1179,10 @@ img:hover .more{
   border-top-right-radius: 5px;
   position: relative;
   overflow: hidden;
+  position:relative;
+}
+.video:hover .more{
+  opacity: 1;
 }
 .video-text{
   width: 263.75px;
@@ -1193,6 +1222,7 @@ color: white;
 .video:hover img{
   scale:1.1;
   transition:all 0.5s;
+  filter:brightness(0.6)
 }
 .photo{
   width: 45px;
