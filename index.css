@@ -13,11 +13,11 @@ body {
 }
 header {
   display: flex;
-  justify-content: space-between;
-  padding: 14px 20px;
+  padding: 14px 15px;
   border-bottom: 1px solid #e5e7eb;
   max-width: 1100px;
   margin:auto;
+  justify-content: space-between;
 }
 
 .logo {
@@ -25,14 +25,20 @@ header {
   font-weight: 800;
   color: #0077ff;
 }
-
 .nav-links {
   display: flex;
-  gap:5px;
-  cursor: pointer;
+  align-items: center;
+  gap: 16px;
+ 
+
 }
-.nav-links a{
-  width: fit-content;
+/*  white-space: nowrap;
+    flex-shrink: 0; */
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
 }
 .red-dot{
   width: 7px;
@@ -109,7 +115,7 @@ svg.lucide {
 }
 .ad{
     display: flex; 
-    column-gap: 10px;
+    gap: 20px;
     border-radius: 10px;
     padding: 40px 0px 40px 40px;
     background: linear-gradient(90deg, #F4F4F4 7%, rgba(255, 255, 255, 0.22) 17%)
@@ -401,6 +407,7 @@ img{
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: all 0.5s;
 }
 .g-logo img{
   height: 16.5px;
@@ -419,7 +426,7 @@ img{
   height: 31px;
   overflow: hidden;
   left: 10px;
-
+  transition: all 0.5s;
 }
 .story-img:hover .story-p{
   height: 47px;
@@ -463,6 +470,7 @@ img{
   height: 12px;
   width: auto;
   padding-left: 10px;
+  transition: all 0.5s;
 }
 .view span{
   font-size: 12px;
@@ -860,7 +868,7 @@ img{
   color:#FFFFFF;
   padding-top: 2px;
 }
-.big-img-box-text >h1{
+.up-move >h1{
   font-weight: 700;
   font-style: Bold;
   font-size: 20px;
@@ -880,6 +888,24 @@ img{
 .big-img-box-text-more span{
   font-size: 14px;
 }
+.up-move{
+  transition: all 0.5s;
+  overflow: hidden;
+  height: 90px;
+}
+.up-move1{
+  transition: all 0.5s;
+  overflow: hidden;
+  height: 50px;
+}
+
+.big-img-box:hover .up-move{
+  transform: translateY(-30px);
+  transition: all 0.5s;
+  opacity: 1;
+  height: 110px;
+}
+
 .small-img-box-text >h1{
   font-weight: 500;
   font-style: Medium;
@@ -890,15 +916,24 @@ img{
   padding: 20px;
   position:absolute;
   width: 263.75px;
-  height: 130.55999755859375px;
+  height: 90px;
   top:50%;
   color: white;
+  overflow: hidden;
+  transition: all 0.5s;
+}
+.small-img-box:hover .small-img-box-text{
+  transform: translateY(-20px);
+  transition: all 0.5s;
+  opacity: 1;
+  height: 110px;
 }
 .small-img-box:hover img{
   scale:1.1;
   transition: all 0.5s;
   filter:brightness(0.8)
 }
+
 .speak-img-container{
   display: flex;
   align-items: flex-start;
